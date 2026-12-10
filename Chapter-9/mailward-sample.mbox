@@ -169,6 +169,21 @@ A reminder for all key holders.
 From Monday the gate code changes; the new one is on the noticeboard.
 Please do not share it outside the club.
 
+From 1006@email.com Mon Sep 07 16:45:00 +0000 2026
+X-Gmail-Labels: Inbox
+From: Boathouse Manager <boathouse@example.org>
+To: Casey Sample <casey@example.com>
+Subject: Gate code
+Date: Mon, 07 Sep 2026 16:45:00 +0000
+Message-ID: <0007.sample@example.org>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=US-ASCII
+
+A reminder for all key holders.
+From Monday the gate code changes; the new one is on the noticeboard.
+Please do not share it outside the club.
+
+
 From 1007@email.com Tue Sep 08 07:10:00 +0000 2026
 X-Gmail-Labels: Sent
 From: Casey Sample <casey@example.com>
@@ -230,6 +245,69 @@ Content-Transfer-Encoding: quoted-printable
 
 Zo=EB covers the caf=E9 on Sunday; Robin has Saturday.
 Float is 12 EUR, in the tin under the counter.
+
+From 1011@email.com Tue Sep 08 07:00:00 +0000 2026
+X-Gmail-Labels: Inbox,=?UTF-8?B?57e057+S?=
+From: Coach Example <coach@example.org>
+To: Casey Sample <casey@example.com>
+Subject: Saturday practice
+Date: Tue, 08 Sep 2026 07:00:00 +0000
+Message-ID: <0012.sample@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-0012"
+
+--mix-0012
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Saturday 07:30 at the boathouse, bay 2. Invite attached, with the notes fro=
+m last session.
+--mix-0012
+Content-Type: text/calendar; method=PUBLISH; name="practice.ics"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="practice.ics"
+
+From 1011@email.com Tue Sep 08 07:00:00 +0000 2026
+X-Gmail-Labels: Inbox,=?UTF-8?B?57e057+S?=
+From: Coach Example <coach@example.org>
+To: Casey Sample <casey@example.com>
+Subject: Saturday practice
+Date: Tue, 08 Sep 2026 07:00:00 +0000
+Message-ID: <0012.sample@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-0012"
+
+--mix-0012
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Saturday 07:30 at the boathouse, bay 2. Invite attached, with the notes fro=
+m last session.
+--mix-0012
+Content-Type: text/calendar; method=PUBLISH; name="practice.ics"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="practice.ics"
+
+From 1011@email.com Tue Sep 08 07:00:00 +0000 2026
+X-Gmail-Labels: Inbox,=?UTF-8?B?57e057+S?=
+From: Coach Example <coach@example.org>
+To: Casey Sample <casey@example.com>
+Subject: Saturday practice
+Date: Tue, 08 Sep 2026 07:00:00 +0000
+Message-ID: <0012.sample@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-0012"
+
+--mix-0012
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Saturday 07:30 at the boathouse, bay 2. Invite attached, with the notes fro=
+m last session.
+--mix-0012
+Content-Type: text/calendar; method=PUBLISH; name="practice.ics"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="practice.ics"
 
 From 1011@email.com Tue Sep 08 07:00:00 +0000 2026
 X-Gmail-Labels: Inbox,=?UTF-8?B?57e057+S?=
